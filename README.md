@@ -87,7 +87,7 @@ The **Rust port** uses Tokio, reqwest, and rusqlite. It can reuse both the quest
 <p align="center">
   <img width="100%" alt="GitHub contributions over the past year and account overview" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-11-cards">
   <br>
-  <img width="49%" alt="Top languages by commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-11-cards">
+  <img width="49%" alt="Top languages by code size" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-11-cards">
   <img width="49%" alt="GitHub stars, commits, pull requests, issues, and repositories contributed to" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-11-cards">
 </p>
 
@@ -185,7 +185,7 @@ The **Rust port** uses Tokio, reqwest, and rusqlite. It can reuse both the quest
 <p align="center">
   <img width="100%" alt="Вклады за год и общая информация об аккаунте" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-11-cards">
   <br>
-  <img width="49%" alt="Основные языки по коммитам" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-11-cards">
+  <img width="49%" alt="Языки по объёму кода" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-11-cards">
   <img width="49%" alt="Звёзды, коммиты, пул-реквесты, задачи и репозитории с вкладами" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-11-cards">
 </p>
 
