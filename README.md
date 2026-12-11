@@ -2,7 +2,7 @@
 
 <p align="center"><a href="#русская-версия">Русская версия</a></p>
 
-<p align="center"><strong>Full-stack Developer &amp; Data Engineer</strong><br>Moscow, Russia · IThub College<br><em>IThub’s unofficial Chief Vibe Coder 😎</em></p>
+<p align="center"><strong>Full-stack Developer &amp; Data Engineer</strong><br>Moscow, Russia · IThub College<br><em>IThub’s unofficial Chief Vibe Coder 😎</em><br>Languages 🇷🇺 🇺🇸 🇪🇸</p>
 
 <p align="center"><a href="https://t.me/datskida"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="mailto:matveymelnikov0909@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
@@ -100,7 +100,7 @@ The **Rust port** uses Tokio, reqwest, and rusqlite. It can reuse both the quest
 
 <h1 align="center">Привет, я Матвей</h1>
 
-<p align="center"><strong>Full-stack разработчик и инженер данных</strong><br>Москва, Россия · колледж IThub<br><em>Неофициально главный вайбкодер Айтихаба 😎</em></p>
+<p align="center"><strong>Full-stack разработчик и инженер данных</strong><br>Москва, Россия · колледж IThub<br><em>Неофициально главный вайбкодер Айтихаба 😎</em><br>Языки 🇷🇺 🇺🇸 🇪🇸</p>
 
 <p align="center"><a href="https://t.me/datskida"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="mailto:matveymelnikov0909@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
