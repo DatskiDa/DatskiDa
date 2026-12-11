@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/Discord-datski__da-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: datski_da">
 </p>
 
-I study in the Department of Programming and IT Product Management at IThub College in Moscow. My interests span web interfaces, backend services, and the data pipelines behind them.
+I study Data Engineering in the Department of Programming and IT Product Management at IThub College in Moscow. My interests span web interfaces, backend services, and the data pipelines behind them.
 
 <p align="center"><img src="assets/ithub-dark-slim.gif" width="100%" alt="Animated IThub logo"></p>
 
@@ -112,7 +112,7 @@ The **Rust port** uses Tokio, reqwest, and rusqlite. It can reuse both the quest
   <img src="https://img.shields.io/badge/Discord-datski__da-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: datski_da">
 </p>
 
-Учусь на кафедре «Программирование и управление ИТ-продуктом» в колледже IThub в Москве. Мне интересны веб-интерфейсы, серверная разработка и конвейеры обработки данных.
+Учусь по направлению «Инженерия данных» (Data Engineering) на кафедре «Программирование и управление ИТ-продуктом» в колледже IThub в Москве. Мне интересны веб-интерфейсы, серверная разработка и конвейеры обработки данных.
 
 <p align="center"><img src="assets/ithub-dark-slim.gif" width="100%" alt="Анимированный логотип IThub"></p>
 
