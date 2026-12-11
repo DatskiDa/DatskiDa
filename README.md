@@ -2,7 +2,7 @@
 
 <p align="center"><a href="#русская-версия">Русская версия</a></p>
 
-<p align="center"><strong>Full-stack Developer &amp; Data Engineer</strong><br>Moscow, Russia · IThub College<br><em>IThub’s unofficial Chief Vibe Coder 😎</em><br>Languages <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f7-1f1fa.png?v8" width="20" height="20" alt="Russian"> <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1fa-1f1f8.png?v8" width="20" height="20" alt="English"> <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ea-1f1f8.png?v8" width="20" height="20" alt="Spanish"></p>
+<p align="center"><strong>Full-stack Developer &amp; Data Engineer</strong><br>Moscow, Russia · IThub College<br><em>IThub’s unofficial Chief Vibe Coder 😎</em><br>Languages I understand <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f7-1f1fa.png?v8" width="20" height="20" alt="Russian"> <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1fa-1f1f8.png?v8" width="20" height="20" alt="English"> <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ea-1f1f8.png?v8" width="20" height="20" alt="Spanish"></p>
 
 <p align="center"><a href="https://t.me/datskida"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="mailto:matveymelnikov0909@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
@@ -100,7 +100,7 @@ The **Rust port** uses Tokio, reqwest, and rusqlite. It can reuse both the quest
 
 <h1 align="center">Привет, я Матвей</h1>
 
-<p align="center"><strong>Full-stack разработчик и инженер данных</strong><br>Москва, Россия · колледж IThub<br><em>Неофициально главный вайбкодер Айтихаба 😎</em><br>Языки <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f7-1f1fa.png?v8" width="20" height="20" alt="Русский"> <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1fa-1f1f8.png?v8" width="20" height="20" alt="Английский"> <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ea-1f1f8.png?v8" width="20" height="20" alt="Испанский"></p>
+<p align="center"><strong>Full-stack разработчик и инженер данных</strong><br>Москва, Россия · колледж IThub<br><em>Неофициально главный вайбкодер Айтихаба 😎</em><br>Языки, которые я понимаю <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f7-1f1fa.png?v8" width="20" height="20" alt="Русский"> <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1fa-1f1f8.png?v8" width="20" height="20" alt="Английский"> <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ea-1f1f8.png?v8" width="20" height="20" alt="Испанский"></p>
 
 <p align="center"><a href="https://t.me/datskida"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="mailto:matveymelnikov0909@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
