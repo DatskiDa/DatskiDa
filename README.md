@@ -2,7 +2,7 @@
 
 <p align="center"><a href="#русская-версия">Русская версия</a></p>
 
-<p align="center"><strong>Full-stack Developer &amp; Data Engineer</strong><br>Moscow, Russia · IThub College<br><em>IThub’s unofficial Chief Vibe Coder 😎</em><br>Languages I understand <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f7-1f1fa.png?v8" width="20" height="20" alt="Russian"> <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1fa-1f1f8.png?v8" width="20" height="20" alt="English"> <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ea-1f1f8.png?v8" width="20" height="20" alt="Spanish"></p>
+<p align="center"><strong>Full-stack Developer &amp; Data Engineer</strong><br>Moscow, Russia · IThub College<br><em>IThub’s unofficial Chief Vibe Coder 😎</em></p>
 
 <p align="center"><a href="https://t.me/datskida"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="mailto:matveymelnikov0909@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
@@ -89,6 +89,7 @@ The **Rust port** uses Tokio, reqwest, and rusqlite. It can reuse both the quest
 <p align="center">
   <img width="100%" alt="GitHub contributions over the past year and account overview" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-11-cards">
   <br>
+  <img width="49%" alt="Top languages by code size" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-11-cards">
   <img width="49%" alt="GitHub stars, commits, pull requests, issues, and repositories contributed to" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-11-cards">
 </p>
 
@@ -101,7 +102,7 @@ The **Rust port** uses Tokio, reqwest, and rusqlite. It can reuse both the quest
 
 <h1 align="center">Привет, я Матвей</h1>
 
-<p align="center"><strong>Full-stack разработчик и инженер данных</strong><br>Москва, Россия · колледж IThub<br><em>Неофициально главный вайбкодер Айтихаба 😎</em><br>Языки, которые я понимаю <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f7-1f1fa.png?v8" width="20" height="20" alt="Русский"> <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1fa-1f1f8.png?v8" width="20" height="20" alt="Английский"> <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ea-1f1f8.png?v8" width="20" height="20" alt="Испанский"></p>
+<p align="center"><strong>Full-stack разработчик и инженер данных</strong><br>Москва, Россия · колледж IThub<br><em>Неофициально главный вайбкодер Айтихаба 😎</em></p>
 
 <p align="center"><a href="https://t.me/datskida"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="mailto:matveymelnikov0909@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
@@ -188,6 +189,7 @@ The **Rust port** uses Tokio, reqwest, and rusqlite. It can reuse both the quest
 <p align="center">
   <img width="100%" alt="Вклады за год и общая информация об аккаунте" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-11-cards">
   <br>
+  <img width="49%" alt="Языки по объёму кода" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-11-cards">
   <img width="49%" alt="Звёзды, коммиты, пул-реквесты, задачи и репозитории с вкладами" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-11-cards">
 </p>
 
