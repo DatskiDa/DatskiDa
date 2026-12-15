@@ -16,7 +16,7 @@
 
 I'm 17 and in my second year studying Data Engineering in the Department of Programming and IT Product Management at IThub College in Moscow. My interests span web interfaces, backend services, and the data pipelines behind them.
 
-I’m currently working with Python and SQL and learning to build data pipelines. I also help develop [Beyond the Tower](https://github.com/DatskiDa/telecom-intern-mvp), a team-built 2D browser game about telecom engineering.
+I’m currently working with Python and SQL and learning to build data pipelines. I also help develop [Beyond the Tower](https://github.com/DatskiDa/telecom-intern-release-beta), a team-built 2D browser game about telecom engineering.
 
 <p align="center"><img src="assets/ithub-dark-slim.gif" width="100%" alt="Animated IThub logo"></p>
 
@@ -58,17 +58,19 @@ I’m currently working with Python and SQL and learning to build data pipelines
 
 **Beyond the Tower** is a story-driven 2D browser game I'm building with my team. It follows Oleg, a 15-year-old student who is unsure what career to pursue. A cell tower on his way to school gets him curious about how mobile networks work and leads him to an internship with a telecom engineer.
 
-Over three in-game days, the player works through hands-on simulations:
+**Release Beta** expands the original MVP from one storyline and three engineering cases to eight questionnaire-based story branches and ten interactive engineering simulations, with three internship days per playthrough.
 
-- **Restore mobile calls.** Check backup lines in a terminal, compare their spare capacity, and reroute calls after an outage.
-- **Find a fiber-optic break.** Compare current measurements with archived readings and use a scanner to locate the fault on a map.
-- **Ease network congestion.** Read traffic charts and shift load while keeping priority traffic connected.
+- **Mobile networks:** antenna alignment, restoring calls, and commissioning a base station.
+- **Network infrastructure:** home Wi-Fi, DHCP, central node outages, and traffic congestion.
+- **Fiber optics:** locating cable faults, cleaning optical connectors, and planning connections for new homes.
 
-Each case shows how engineers use diagnostics and measurements to make decisions under real constraints.
+The game features pixel-art visuals, three browser-based save slots, desktop and mobile controls, and a developer mode for launching any scene or engineering case directly.
 
-<a href="https://datskida.github.io/telecom-intern-mvp/"><img src="assets/tower-dawn.webp" width="680" alt="Pixel-art telecom tower at dawn from Beyond the Tower"></a>
+**Stack:** TypeScript, React, Zustand, Vite, Web Audio API.
 
-[Play in your browser](https://datskida.github.io/telecom-intern-mvp/) · [Repository](https://github.com/DatskiDa/telecom-intern-mvp) · [Release v1.0.0](https://github.com/DatskiDa/telecom-intern-mvp/releases/tag/v1.0.0)
+<a href="https://datskida.github.io/telecom-intern-release-beta/"><img src="assets/tower-dawn.webp" width="680" alt="Pixel-art telecom tower at dawn from Beyond the Tower"></a>
+
+[Play in your browser](https://datskida.github.io/telecom-intern-release-beta/) · [Repository](https://github.com/DatskiDa/telecom-intern-release-beta) · [Original MVP](https://github.com/DatskiDa/telecom-intern-mvp)
 
 ## Telegram Exam Trainer
 
@@ -116,7 +118,7 @@ The **Rust port** uses Tokio, reqwest, and rusqlite. It can reuse both the quest
 
 Мне 17 лет, я на втором курсе по направлению «Инженерия данных» (Data Engineering) на кафедре «Программирование и управление ИТ-продуктом» в колледже IThub в Москве. Мне интересны веб-интерфейсы, серверная разработка и конвейеры обработки данных.
 
-Сейчас работаю с Python и SQL и учусь строить пайплайны обработки данных. В команде разрабатываю [«За пределами вышки»](https://github.com/DatskiDa/telecom-intern-mvp) — браузерную 2D-игру о работе инженера связи.
+Сейчас работаю с Python и SQL и учусь строить пайплайны обработки данных. В команде разрабатываю [«За пределами вышки»](https://github.com/DatskiDa/telecom-intern-release-beta) — браузерную 2D-игру о работе инженера связи.
 
 <p align="center"><img src="assets/ithub-dark-slim.gif" width="100%" alt="Анимированный логотип IThub"></p>
 
@@ -158,17 +160,19 @@ The **Rust port** uses Tokio, reqwest, and rusqlite. It can reuse both the quest
 
 Мы с командой делаем сюжетную 2D-игру для браузера. Её герой, 15-летний Олег, пока не знает, кем хочет стать. По дороге в школу он замечает вышку связи, начинает разбираться в работе мобильных сетей и попадает на стажировку к телеком-инженеру.
 
-За три игровых дня игрок решает три задачи на учебной сети.
+**Release Beta** расширяет первоначальный MVP: вместо одной сюжетной ветки и трёх инженерных кейсов доступны восемь веток по результатам анкеты и десять интерактивных инженерных задач. Каждое прохождение включает три дня стажировки.
 
-- **Восстановить мобильные звонки.** Проверить резервные линии через терминал, оценить свободную ёмкость и распределить звонки после сбоя.
-- **Найти обрыв оптоволокна.** Сравнить текущие замеры с архивными и с помощью сканера найти место повреждения на карте.
-- **Снять перегрузку канала.** Изучить графики и перераспределить нагрузку, сохранив связь для приоритетного трафика.
+- **Мобильные сети:** настройка антенны, восстановление звонков и запуск базовой станции.
+- **Сетевая инфраструктура:** домашний Wi-Fi, DHCP, аварии центрального узла и перегрузка канала.
+- **Оптоволокно:** поиск обрыва, очистка оптических коннекторов и проектирование подключения новых домов.
 
-Кейсы показывают, как инженер проверяет состояние сети, анализирует данные и выбирает решение с учётом ограничений.
+В игре есть пиксельная графика, три слота сохранения в браузере, управление на ПК и телефоне, а также режим разработчика для прямого запуска любой сцены или инженерного кейса.
 
-<a href="https://datskida.github.io/telecom-intern-mvp/"><img src="assets/tower-dawn.webp" width="680" alt="Пиксельная вышка связи на рассвете из игры «За пределами вышки»"></a>
+**Стек:** TypeScript, React, Zustand, Vite, Web Audio API.
 
-[Играть в браузере](https://datskida.github.io/telecom-intern-mvp/) · [Репозиторий](https://github.com/DatskiDa/telecom-intern-mvp) · [Релиз v1.0.0](https://github.com/DatskiDa/telecom-intern-mvp/releases/tag/v1.0.0)
+<a href="https://datskida.github.io/telecom-intern-release-beta/"><img src="assets/tower-dawn.webp" width="680" alt="Пиксельная вышка связи на рассвете из игры «За пределами вышки»"></a>
+
+[Играть в браузере](https://datskida.github.io/telecom-intern-release-beta/) · [Репозиторий](https://github.com/DatskiDa/telecom-intern-release-beta) · [Первоначальный MVP](https://github.com/DatskiDa/telecom-intern-mvp)
 
 ## Тренажёр к экзамену в Telegram
 
