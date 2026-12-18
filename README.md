@@ -123,10 +123,10 @@ The **Rust port** uses Tokio, reqwest, and rusqlite. It can reuse both the quest
 ## GitHub stats
 
 <p align="center">
-  <img width="100%" alt="GitHub contributions over the past year and account overview" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-11-cards">
+  <img width="100%" alt="GitHub contributions over the past year and account overview" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-18-cards">
   <br>
-  <img width="49%" alt="Top languages by code size" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-11-cards">
-  <img width="49%" alt="GitHub stars, commits, pull requests, issues, and repositories contributed to" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-11-cards">
+  <img width="49%" alt="Top languages by code size" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-18-cards">
+  <img width="49%" alt="GitHub stars, commits, pull requests, issues, and repositories contributed to" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-18-cards">
 </p>
 
 [Public repositories](https://github.com/DatskiDa?tab=repositories) · [Little Hackathons](https://github.com/Little-hackathons)
@@ -259,10 +259,10 @@ The **Rust port** uses Tokio, reqwest, and rusqlite. It can reuse both the quest
 ## Статистика GitHub
 
 <p align="center">
-  <img width="100%" alt="Вклады за год и общая информация об аккаунте" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-11-cards">
+  <img width="100%" alt="Вклады за год и общая информация об аккаунте" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-18-cards">
   <br>
-  <img width="49%" alt="Языки по объёму кода" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-11-cards">
-  <img width="49%" alt="Звёзды, коммиты, пул-реквесты, задачи и репозитории с вкладами" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-11-cards">
+  <img width="49%" alt="Языки по объёму кода" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-18-cards">
+  <img width="49%" alt="Звёзды, коммиты, пул-реквесты, задачи и репозитории с вкладами" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-18-cards">
 </p>
 
 [Публичные репозитории](https://github.com/DatskiDa?tab=repositories) · [Little Hackathons](https://github.com/Little-hackathons)
