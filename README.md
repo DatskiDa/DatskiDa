@@ -120,15 +120,6 @@ The **Rust port** uses Tokio, reqwest, and rusqlite. It can reuse both the quest
 
 [Python fork](https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation) · [Rust port](https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation-rust)
 
-## GitHub stats
-
-<p align="center">
-  <img width="100%" alt="GitHub contributions over the past year and account overview" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-18-cards">
-  <br>
-  <img width="49%" alt="Top languages by code size" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-18-cards">
-  <img width="49%" alt="GitHub stars, commits, pull requests, issues, and repositories contributed to" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-18-cards">
-</p>
-
 [Public repositories](https://github.com/DatskiDa?tab=repositories) · [Little Hackathons](https://github.com/Little-hackathons)
 
 ## Русская версия
@@ -255,15 +246,6 @@ The **Rust port** uses Tokio, reqwest, and rusqlite. It can reuse both the quest
 <a href="https://raw.githubusercontent.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation/HEAD/assets/demo.png"><img src="https://raw.githubusercontent.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation/HEAD/assets/demo.png" alt="Диалог в Telegram с экзаменационным вопросом, неверным ответом и пояснением бота" width="480"></a>
 
 [Форк на Python](https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation) · [Порт на Rust](https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation-rust)
-
-## Статистика GitHub
-
-<p align="center">
-  <img width="100%" alt="Вклады за год и общая информация об аккаунте" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-18-cards">
-  <br>
-  <img width="49%" alt="Языки по объёму кода" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-18-cards">
-  <img width="49%" alt="Звёзды, коммиты, пул-реквесты, задачи и репозитории с вкладами" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DatskiDa&amp;theme=github_dark&amp;v=2026-12-18-cards">
-</p>
 
 [Публичные репозитории](https://github.com/DatskiDa?tab=repositories) · [Little Hackathons](https://github.com/Little-hackathons)
 
