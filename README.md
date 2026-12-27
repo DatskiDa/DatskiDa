@@ -2,16 +2,7 @@
 
 **Data Engineer · Full-stack Developer** · Moscow · IThub College · [Русская версия](#русская-версия)
 
-**Python** is my primary programming language. I have advanced **SQL** skills and I’m learning to build data pipelines. I develop Beyond the Tower and maintain Minder 1.2.0 with Little Hackathons.
-
-[Telegram](https://t.me/datskida) · [Email](mailto:matveymelnikov0909@gmail.com) · [Little Hackathons](https://github.com/Little-hackathons)
-
-<details>
-<summary>More about me & contact links</summary>
-
-I'm 17 and in my second year studying Data Engineering in the Department of Programming and IT Product Management at IThub College in Moscow. My interests span web interfaces, backend services, and the data pipelines behind them.
-
-*IThub’s unofficial Chief Vibe Coder 😎*
+**Python** is my primary programming language. I have advanced **SQL** skills and I’m learning to build data pipelines. I develop Beyond the Tower and maintain Minder 1.2.0 with [Little Hackathons](https://github.com/Little-hackathons).
 
 <p align="center"><a href="https://t.me/datskida"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="mailto:matveymelnikov0909@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
@@ -22,6 +13,13 @@ I'm 17 and in my second year studying Data Engineering in the Department of Prog
   <a href="https://x.com/G12967290Games"><img src="https://img.shields.io/badge/X-24292F?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)"></a>
   <img src="https://img.shields.io/badge/Discord-datski__da-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: datski_da">
 </p>
+
+<details>
+<summary>More about me</summary>
+
+I'm 17 and in my second year studying Data Engineering in the Department of Programming and IT Product Management at IThub College in Moscow. My interests span web interfaces, backend services, and the data pipelines behind them.
+
+*IThub’s unofficial Chief Vibe Coder 😎*
 
 <p align="center"><img src="assets/ithub-dark-slim.gif" width="100%" alt="Animated IThub logo"></p>
 
@@ -138,16 +136,7 @@ An offline planner for Windows and Android.
 
 **Инженер данных · Full-stack разработчик** · Москва · IThub College
 
-Мой основной язык программирования — **Python**. Владею **SQL** на продвинутом уровне. Учусь строить пайплайны обработки данных. В команде Little Hackathons разрабатываю «За пределами вышки» и поддерживаю Minder 1.2.0.
-
-[Telegram](https://t.me/datskida) · [Email](mailto:matveymelnikov0909@gmail.com) · [Little Hackathons](https://github.com/Little-hackathons)
-
-<details>
-<summary>Обо мне и другие контакты</summary>
-
-Мне 17 лет, я на втором курсе по направлению «Инженерия данных» (Data Engineering) на кафедре «Программирование и управление ИТ-продуктом» в колледже IThub в Москве. Мне интересны веб-интерфейсы, серверная разработка и конвейеры обработки данных.
-
-*Неофициально главный вайбкодер Айтихаба 😎*
+Мой основной язык программирования — **Python**. Владею **SQL** на продвинутом уровне. Учусь строить пайплайны обработки данных. В команде [Little Hackathons](https://github.com/Little-hackathons) разрабатываю «За пределами вышки» и поддерживаю Minder 1.2.0.
 
 <p align="center"><a href="https://t.me/datskida"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="mailto:matveymelnikov0909@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
@@ -158,6 +147,13 @@ An offline planner for Windows and Android.
   <a href="https://x.com/G12967290Games"><img src="https://img.shields.io/badge/X-24292F?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)"></a>
   <img src="https://img.shields.io/badge/Discord-datski__da-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: datski_da">
 </p>
+
+<details>
+<summary>Обо мне</summary>
+
+Мне 17 лет, я на втором курсе по направлению «Инженерия данных» (Data Engineering) на кафедре «Программирование и управление ИТ-продуктом» в колледже IThub в Москве. Мне интересны веб-интерфейсы, серверная разработка и конвейеры обработки данных.
+
+*Неофициально главный вайбкодер Айтихаба 😎*
 
 <p align="center"><img src="assets/ithub-dark-slim.gif" width="100%" alt="Анимированный логотип IThub"></p>
 
