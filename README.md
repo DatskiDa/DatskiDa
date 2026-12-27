@@ -1,8 +1,10 @@
-# Hi, I'm Matthew
+# Matvey
 
-**Data Engineer · Full-stack Developer** · Moscow · IThub College · [Русская версия](#русская-версия)
+**Open to Data Engineer and Middle Python Developer roles** · [Русская версия](#русская-версия)
 
-**Python** is my primary programming language. I have advanced **SQL** skills and I’m learning to build data pipelines. I develop Beyond the Tower and maintain Minder 1.2.0 with [Little Hackathons](https://github.com/Little-hackathons).
+Moscow · Remote, hybrid or on-site · English B1
+
+I build data pipelines and Telegram bots in **Python**, my primary language. I use **SQL** at an advanced level to build reporting tables and check that sales totals match across processing stages.
 
 <p align="center"><a href="https://t.me/datskida"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="mailto:matveymelnikov0909@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
@@ -14,27 +16,23 @@
   <img src="https://img.shields.io/badge/Discord-datski__da-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: datski_da">
 </p>
 
-<details open>
-<summary>More about me</summary>
+## Technical skills
 
-I'm 17 and in my second year studying Data Engineering in the Department of Programming and IT Product Management at IThub College in Moscow. My interests span web interfaces, backend services, and the data pipelines behind them.
-
-*IThub’s unofficial Chief Vibe Coder 😎*
-
-<p align="center"><img src="assets/ithub-dark-slim.gif" width="100%" alt="Animated IThub logo"></p>
-
-</details>
-
-## Tech stack
-
-| Area | Languages & tools |
+| Area | Tools and experience |
 | --- | --- |
-| Data | **Python**, **SQL**, MySQL, SQLite |
-| Frontend | TypeScript, JavaScript, React, Next.js, Vite, HTML5, CSS3 |
-| Backend | Python, Node.js, PHP |
-| Mobile & desktop | Flutter, Dart |
-| Other languages | Rust, Java, C, C++, C# |
-| Tools & design | Git, GitHub, GitLab, Linux, Mocha, Figma, Canva |
+| Data processing | **Python**, pandas, PyArrow · CSV validation, Parquet export |
+| Databases | **SQL**, PostgreSQL, SQLite, MySQL, DuckDB · upserts and reporting queries |
+| Pipelines | dbt, Airflow, Docker Compose, GitHub Actions · scheduling and data tests |
+| Application development | TypeScript, React, Flutter, Dart, Rust · Git and Linux |
+
+## [Retail ETL Pipeline](https://github.com/DatskiDa/retail-etl-pipeline)
+
+I built a pipeline that validates online orders, loads them into PostgreSQL and creates daily and product sales tables with dbt.
+
+- On a synthetic dataset of 26 orders, the pipeline accepted 18 and isolated 8 with a reason for each rejection.
+- I used PostgreSQL `ON CONFLICT` to prevent duplicate orders on reruns and added 11 dbt tests, including a revenue check across tables.
+
+[SQL queries](https://github.com/DatskiDa/retail-etl-pipeline/blob/HEAD/sql/analysis.sql) · [Analysis notebook](https://github.com/DatskiDa/retail-etl-pipeline/blob/HEAD/notebooks/retail_analysis.ipynb) · [Airflow DAG](https://github.com/DatskiDa/retail-etl-pipeline/blob/HEAD/dags/retail_etl_dag.py)
 
 ## Projects with [Little Hackathons](https://github.com/Little-hackathons)
 
@@ -55,7 +53,7 @@ The **Rust port** uses Tokio, reqwest, and rusqlite. It can reuse both the quest
 
 </details>
 
-A study bot that tracks progress in SQLite and revisits missed questions.  
+I added SQLite progress tracking, practice for missed questions and retries that preserve answers when the grading service is down.  
 [Python fork](https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation) · [Rust port](https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation-rust)
 
 ---
@@ -85,7 +83,7 @@ The game features pixel-art visuals, three browser-based save slots, desktop and
 
 </details>
 
-A browser game about a telecom internship.  
+I co-developed a browser game about a telecom internship. The beta includes eight story branches and ten engineering simulations.  
 [Play in your browser](https://little-hackathons.github.io/telecom-intern-release-beta/) · [Repository](https://github.com/Little-hackathons/telecom-intern-release-beta) · [Presentation (PDF)](https://github.com/Little-hackathons/telecom-intern-release-beta/blob/HEAD/presentation/za-predelami-vyshki.pdf)
 
 ---
@@ -115,10 +113,17 @@ An offline-first personal planner for Windows and Android based on [VasinAlexand
 
 </details>
 
-An offline planner for Windows and Android.  
+I built the Windows version of this offline planner and redesigned the desktop and Android interfaces for release 1.2.0.  
 [Download v1.2.0](https://github.com/Little-hackathons/Minder/releases/tag/v1.2.0) · [Repository](https://github.com/Little-hackathons/Minder) · [Original by VasinAlexander](https://github.com/VasinAlexander/Minder)
 
 [Public repositories](https://github.com/DatskiDa?tab=repositories) · [Little Hackathons](https://github.com/Little-hackathons)
+
+## Education
+
+**IThub College, Moscow** · Data Engineering · Second year  
+Department of Programming and IT Product Management
+
+<p align="center"><img src="assets/ithub-dark-slim.gif" width="100%" alt="Animated IThub logo"></p>
 
 ## GitHub
 
@@ -132,11 +137,13 @@ An offline planner for Windows and Android.
 <details>
 <summary>Профиль на русском</summary>
 
-# Привет, я Матвей
+# Матвей
 
-**Инженер данных · Full-stack разработчик** · Москва · IThub College
+**Ищу работу на позиции Data Engineer или Middle Python Developer**
 
-Мой основной язык программирования — **Python**. Владею **SQL** на продвинутом уровне. Учусь строить пайплайны обработки данных. В команде [Little Hackathons](https://github.com/Little-hackathons) разрабатываю «За пределами вышки» и поддерживаю Minder 1.2.0.
+Москва · Удалённо, гибрид или офис · Английский B1
+
+Мой основной язык — **Python**. На нём я пишу пайплайны обработки данных и Telegram-ботов. Владею **SQL** на продвинутом уровне. Строю витрины данных и сверяю выручку на разных этапах загрузки.
 
 <p align="center"><a href="https://t.me/datskida"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="mailto:matveymelnikov0909@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
@@ -148,27 +155,23 @@ An offline planner for Windows and Android.
   <img src="https://img.shields.io/badge/Discord-datski__da-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: datski_da">
 </p>
 
-<details open>
-<summary>Обо мне</summary>
+## Технические навыки
 
-Мне 17 лет, я на втором курсе по направлению «Инженерия данных» (Data Engineering) на кафедре «Программирование и управление ИТ-продуктом» в колледже IThub в Москве. Мне интересны веб-интерфейсы, серверная разработка и конвейеры обработки данных.
-
-*Неофициально главный вайбкодер Айтихаба 😎*
-
-<p align="center"><img src="assets/ithub-dark-slim.gif" width="100%" alt="Анимированный логотип IThub"></p>
-
-</details>
-
-## Технологии
-
-| Направление | Языки и инструменты |
+| Направление | Инструменты и опыт |
 | --- | --- |
-| Данные | **Python**, **SQL**, MySQL, SQLite |
-| Frontend | TypeScript, JavaScript, React, Next.js, Vite, HTML5, CSS3 |
-| Backend | Python, Node.js, PHP |
-| Мобильные и десктопные приложения | Flutter, Dart |
-| Другие языки | Rust, Java, C, C++, C# |
-| Инструменты и дизайн | Git, GitHub, GitLab, Linux, Mocha, Figma, Canva |
+| Обработка данных | **Python**, pandas, PyArrow · проверка CSV и выгрузка в Parquet |
+| Базы данных | **SQL**, PostgreSQL, SQLite, MySQL, DuckDB · обновление записей и аналитические запросы |
+| Пайплайны | dbt, Airflow, Docker Compose, GitHub Actions · запуск по расписанию и тесты данных |
+| Разработка приложений | TypeScript, React, Flutter, Dart, Rust · Git и Linux |
+
+## [Retail ETL Pipeline](https://github.com/DatskiDa/retail-etl-pipeline/blob/HEAD/README.ru.md)
+
+Разработал пайплайн для интернет-магазина. Он проверяет заказы, загружает их в PostgreSQL и с помощью dbt строит витрины продаж по дням и товарам.
+
+- На тестовом наборе из 26 заказов пайплайн принял 18, а 8 записей с ошибками сохранил отдельно с указанием причин.
+- Настроил загрузку через `ON CONFLICT`, чтобы повторный запуск не создавал дубликаты. Добавил 11 тестов dbt, включая сверку выручки между таблицами.
+
+[SQL-запросы](https://github.com/DatskiDa/retail-etl-pipeline/blob/HEAD/sql/analysis.sql) · [Анализ данных](https://github.com/DatskiDa/retail-etl-pipeline/blob/HEAD/notebooks/retail_analysis.ru.ipynb) · [Граф Airflow](https://github.com/DatskiDa/retail-etl-pipeline/blob/HEAD/dags/retail_etl_dag.py)
 
 ## Проекты с командой [Little Hackathons](https://github.com/Little-hackathons)
 
@@ -189,7 +192,7 @@ An offline planner for Windows and Android.
 
 </details>
 
-Бот с разбором ошибок и сохранением прогресса в SQLite.  
+Добавил сохранение прогресса в SQLite, тренировку по ошибкам и повторную проверку без потери ответа при сбое сервиса.  
 [Форк на Python](https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation) · [Порт на Rust](https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation-rust)
 
 ---
@@ -219,7 +222,7 @@ An offline planner for Windows and Android.
 
 </details>
 
-Браузерная игра о стажировке у инженера связи.  
+Вместе с командой разработал браузерную игру о стажировке у инженера связи. В бета-версии 8 сюжетных веток и 10 инженерных задач.  
 [Играть в браузере](https://little-hackathons.github.io/telecom-intern-release-beta/) · [Репозиторий](https://github.com/Little-hackathons/telecom-intern-release-beta) · [Презентация PDF](https://github.com/Little-hackathons/telecom-intern-release-beta/blob/HEAD/presentation/za-predelami-vyshki.pdf)
 
 ---
@@ -249,9 +252,16 @@ An offline planner for Windows and Android.
 
 </details>
 
-Офлайн-планировщик для Windows и Android.  
+К релизу 1.2.0 разработал Windows-версию офлайн-планировщика и обновил интерфейсы для ПК и Android.  
 [Скачать v1.2.0](https://github.com/Little-hackathons/Minder/releases/tag/v1.2.0) · [Репозиторий](https://github.com/Little-hackathons/Minder) · [Оригинал от VasinAlexander](https://github.com/VasinAlexander/Minder)
 
 [Публичные репозитории](https://github.com/DatskiDa?tab=repositories) · [Little Hackathons](https://github.com/Little-hackathons)
+
+## Образование
+
+**Колледж IThub, Москва** · Инженерия данных · 2-й курс  
+Кафедра программирования и управления ИТ-продуктом
+
+<p align="center"><img src="assets/ithub-dark-slim.gif" width="100%" alt="Анимированный логотип IThub"></p>
 
 </details>
