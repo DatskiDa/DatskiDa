@@ -1,8 +1,17 @@
-<h1 align="center">Hi, I'm Matthew</h1>
+# Hi, I'm Matthew
 
-<p align="center"><a href="#русская-версия">Русская версия</a></p>
+**Data Engineer · Full-stack Developer** · Moscow · IThub College · [Русская версия](#русская-версия)
 
-<p align="center"><strong>Full-stack Developer &amp; Data Engineer</strong><br>Moscow, Russia · IThub College<br><em>IThub’s unofficial Chief Vibe Coder 😎</em></p>
+**Python** is my primary programming language. I have advanced **SQL** skills and I’m learning to build data pipelines. I develop Beyond the Tower and maintain Minder 1.2.0 with Little Hackathons.
+
+[Telegram](https://t.me/datskida) · [Email](mailto:matveymelnikov0909@gmail.com) · [Little Hackathons](https://github.com/Little-hackathons)
+
+<details>
+<summary>More about me & contact links</summary>
+
+I'm 17 and in my second year studying Data Engineering in the Department of Programming and IT Product Management at IThub College in Moscow. My interests span web interfaces, backend services, and the data pipelines behind them.
+
+*IThub’s unofficial Chief Vibe Coder 😎*
 
 <p align="center"><a href="https://t.me/datskida"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="mailto:matveymelnikov0909@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
@@ -14,49 +23,47 @@
   <img src="https://img.shields.io/badge/Discord-datski__da-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: datski_da">
 </p>
 
-I'm 17 and in my second year studying Data Engineering in the Department of Programming and IT Product Management at IThub College in Moscow. My interests span web interfaces, backend services, and the data pipelines behind them.
-
-My primary programming language is **Python**, and I have advanced **SQL** skills. I’m learning to build data pipelines. With my team at [Little Hackathons](https://github.com/Little-hackathons), I develop [Beyond the Tower](https://github.com/Little-hackathons/telecom-intern-release-beta) and maintain the Windows & Android 1.2.0 release of [Minder](https://github.com/Little-hackathons/Minder).
-
 <p align="center"><img src="assets/ithub-dark-slim.gif" width="100%" alt="Animated IThub logo"></p>
 
-## Technologies & tools
+</details>
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript" title="TypeScript">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="40" height="40" alt="Java" title="Java">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="40" height="40" alt="C" title="C">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++" title="C++">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="40" height="40" alt="C#" title="C#">
-  <img src="https://skillicons.dev/icons?i=rust" width="40" height="40" alt="Rust" title="Rust">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40" alt="Python" title="Python">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="40" height="40" alt="Dart" title="Dart">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="40" height="40" alt="Flutter" title="Flutter">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL" title="MySQL">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="40" height="40" alt="Linux" title="Linux">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5" title="HTML5">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3" title="CSS3">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="40" height="40" alt="PHP" title="PHP">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js" title="Node.js">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="40" height="40" alt="React" title="React">
-  <img src="https://skillicons.dev/icons?i=nextjs" width="40" height="40" alt="Next.js" title="Next.js">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="40" height="40" alt="Vite" title="Vite">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="40" height="40" alt="SQLite" title="SQLite">
-  <img src="https://skillicons.dev/icons?i=github" width="40" height="40" alt="GitHub" title="GitHub">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitlab/gitlab-original.svg" width="40" height="40" alt="GitLab" title="GitLab">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mocha/mocha-original.svg" width="40" height="40" alt="Mocha" title="Mocha">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="40" height="40" alt="Figma" title="Figma">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" width="40" height="40" alt="Canva" title="Canva">
-</p>
+## Tech stack
 
-**Data** · Python, SQL, MySQL, SQLite  
-**Web development** · HTML5, CSS3, JavaScript, TypeScript, PHP, Node.js, React, Next.js, Vite  
-**Programming & tools** · Dart, Flutter, Java, C, C++, C#, Rust, Git, GitHub, GitLab, Linux, Mocha  
-**Design** · Figma, Canva
+| Area | Languages & tools |
+| --- | --- |
+| Data | **Python**, **SQL**, MySQL, SQLite |
+| Frontend | TypeScript, JavaScript, React, Next.js, Vite, HTML5, CSS3 |
+| Backend | Python, Node.js, PHP |
+| Mobile & desktop | Flutter, Dart |
+| Other languages | Rust, Java, C, C++, C# |
+| Tools & design | Git, GitHub, GitLab, Linux, Mocha, Figma, Canva |
 
-## Featured project · Beyond the Tower
+## Projects with [Little Hackathons](https://github.com/Little-hackathons)
+
+<details>
+<summary><strong>Telegram Exam Trainer</strong> · Python / Rust</summary>
+
+A Telegram study bot based on [nogcoJlHyx’s original project](https://github.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation). Students answer questions from an exam bank, see the reference answer and an explanation after each attempt, and get a score at the end. Multiple-choice and simple numerical answers are checked against predefined rules. Open-ended answers are evaluated by a local checking service.
+
+**What I added to the Python fork**
+
+- **Progress in SQLite.** `/resume` picks up at the current question, even after a restart.
+- **Practice missed questions.** `/mistakes` starts a session with questions that were answered incorrectly on the latest attempt. A correct answer clears that question from the review list.
+- **Retry interrupted checks.** If the checking service is unavailable, the bot saves the original answer and keeps the current score. `/retry` checks the same answer again.
+
+The **Rust port** uses Tokio, reqwest, and rusqlite. It can reuse both the question bank (`questions.json`) and the progress database (`progress.sqlite3`) from the Python version.
+
+<a href="https://raw.githubusercontent.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation/HEAD/assets/demo.png"><img src="https://raw.githubusercontent.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation/HEAD/assets/demo.png" alt="Telegram chat showing an exam question, an incorrect answer, and the bot’s explanation" width="480"></a>
+
+</details>
+
+A study bot that tracks progress in SQLite and revisits missed questions.  
+[Python fork](https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation) · [Rust port](https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation-rust)
+
+---
+
+<details>
+<summary><strong>Beyond the Tower</strong> · TypeScript / React</summary>
 
 **Beyond the Tower** is a story-driven 2D browser game I'm building with my team. It follows Oleg, a 15-year-old student who is unsure what career to pursue. A cell tower on his way to school gets him curious about how mobile networks work and leads him to an internship with a telecom engineer.
 
@@ -78,9 +85,15 @@ The game features pixel-art visuals, three browser-based save slots, desktop and
 | **Telecom office** | **Internship finale** |
 | ![Telecom office](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/src/assets/case-05/office.webp) | ![Internship finale](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/screenshots/ending.jpg) |
 
+</details>
+
+A browser game about a telecom internship.  
 [Play in your browser](https://little-hackathons.github.io/telecom-intern-release-beta/) · [Repository](https://github.com/Little-hackathons/telecom-intern-release-beta) · [Presentation (PDF)](https://github.com/Little-hackathons/telecom-intern-release-beta/blob/HEAD/presentation/za-predelami-vyshki.pdf)
 
-## Minder
+---
+
+<details>
+<summary><strong>Minder</strong> · Flutter / Dart</summary>
 
 An offline-first personal planner for Windows and Android based on [VasinAlexander’s original Android app](https://github.com/VasinAlexander/Minder). It brings daily focus (“Nine Things” 1-3-5), quick capture, timed checklists, the Eisenhower matrix, and Kanban boards into one local app—no accounts or cloud required.
 
@@ -102,34 +115,39 @@ An offline-first personal planner for Windows and Android based on [VasinAlexand
 | :---: | :---: | :---: |
 | <img src="https://raw.githubusercontent.com/Little-hackathons/Minder/main/screenshots/mobile-home.png" width="220" alt="Home on Android"> | <img src="https://raw.githubusercontent.com/Little-hackathons/Minder/main/screenshots/mobile-matrix.png" width="220" alt="Matrix on Android"> | <img src="https://raw.githubusercontent.com/Little-hackathons/Minder/main/screenshots/mobile-kanban.png" width="220" alt="Kanban on Android"> |
 
+</details>
+
+An offline planner for Windows and Android.  
 [Download v1.2.0](https://github.com/Little-hackathons/Minder/releases/tag/v1.2.0) · [Repository](https://github.com/Little-hackathons/Minder) · [Original by VasinAlexander](https://github.com/VasinAlexander/Minder)
 
-## Telegram Exam Trainer
-
-A Telegram study bot based on [nogcoJlHyx’s original project](https://github.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation). Students answer questions from an exam bank, see the reference answer and an explanation after each attempt, and get a score at the end. Multiple-choice and simple numerical answers are checked against predefined rules. Open-ended answers are evaluated by a local checking service.
-
-**What I added to the Python fork**
-
-- **Progress in SQLite.** `/resume` picks up at the current question, even after a restart.
-- **Practice missed questions.** `/mistakes` starts a session with questions that were answered incorrectly on the latest attempt. A correct answer clears that question from the review list.
-- **Retry interrupted checks.** If the checking service is unavailable, the bot saves the original answer and keeps the current score. `/retry` checks the same answer again.
-
-The **Rust port** uses Tokio, reqwest, and rusqlite. It can reuse both the question bank (`questions.json`) and the progress database (`progress.sqlite3`) from the Python version.
-
-<a href="https://raw.githubusercontent.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation/HEAD/assets/demo.png"><img src="https://raw.githubusercontent.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation/HEAD/assets/demo.png" alt="Telegram chat showing an exam question, an incorrect answer, and the bot’s explanation" width="480"></a>
-
-[Python fork](https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation) · [Rust port](https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation-rust)
-
 [Public repositories](https://github.com/DatskiDa?tab=repositories) · [Little Hackathons](https://github.com/Little-hackathons)
+
+## GitHub
+
+[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FDatskiDa&query=%24.public_repos&label=public%20repos&color=3979bd)](https://github.com/DatskiDa?tab=repositories)
+[![Followers](https://img.shields.io/github/followers/DatskiDa?style=flat)](https://github.com/DatskiDa?tab=followers)
+
+![GitHub contribution calendar / График активности на GitHub](assets/activity.svg)
 
 ## Русская версия
 
 <details>
-<summary>Открыть профиль на русском</summary>
+<summary>Профиль на русском</summary>
 
-<h1 align="center">Привет, я Матвей</h1>
+# Привет, я Матвей
 
-<p align="center"><strong>Full-stack разработчик и инженер данных</strong><br>Москва, Россия · колледж IThub<br><em>Неофициально главный вайбкодер Айтихаба 😎</em></p>
+**Инженер данных · Full-stack разработчик** · Москва · IThub College
+
+Мой основной язык программирования — **Python**. Владею **SQL** на продвинутом уровне. Учусь строить пайплайны обработки данных. В команде Little Hackathons разрабатываю «За пределами вышки» и поддерживаю Minder 1.2.0.
+
+[Telegram](https://t.me/datskida) · [Email](mailto:matveymelnikov0909@gmail.com) · [Little Hackathons](https://github.com/Little-hackathons)
+
+<details>
+<summary>Обо мне и другие контакты</summary>
+
+Мне 17 лет, я на втором курсе по направлению «Инженерия данных» (Data Engineering) на кафедре «Программирование и управление ИТ-продуктом» в колледже IThub в Москве. Мне интересны веб-интерфейсы, серверная разработка и конвейеры обработки данных.
+
+*Неофициально главный вайбкодер Айтихаба 😎*
 
 <p align="center"><a href="https://t.me/datskida"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="mailto:matveymelnikov0909@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
@@ -141,49 +159,47 @@ The **Rust port** uses Tokio, reqwest, and rusqlite. It can reuse both the quest
   <img src="https://img.shields.io/badge/Discord-datski__da-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: datski_da">
 </p>
 
-Мне 17 лет, я на втором курсе по направлению «Инженерия данных» (Data Engineering) на кафедре «Программирование и управление ИТ-продуктом» в колледже IThub в Москве. Мне интересны веб-интерфейсы, серверная разработка и конвейеры обработки данных.
-
-Мой основной язык программирования — **Python**. Владею **SQL** на продвинутом уровне. Сейчас учусь строить пайплайны обработки данных. В команде [Little Hackathons](https://github.com/Little-hackathons) разрабатываю браузерную 2D-игру [«За пределами вышки»](https://github.com/Little-hackathons/telecom-intern-release-beta) и развиваю кроссплатформенный планировщик [Minder](https://github.com/Little-hackathons/Minder).
-
 <p align="center"><img src="assets/ithub-dark-slim.gif" width="100%" alt="Анимированный логотип IThub"></p>
 
-## Технологии и инструменты
+</details>
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript" title="TypeScript">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="40" height="40" alt="Java" title="Java">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="40" height="40" alt="C" title="C">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++" title="C++">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="40" height="40" alt="C#" title="C#">
-  <img src="https://skillicons.dev/icons?i=rust" width="40" height="40" alt="Rust" title="Rust">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40" alt="Python" title="Python">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="40" height="40" alt="Dart" title="Dart">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="40" height="40" alt="Flutter" title="Flutter">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL" title="MySQL">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="40" height="40" alt="Linux" title="Linux">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5" title="HTML5">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3" title="CSS3">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="40" height="40" alt="PHP" title="PHP">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js" title="Node.js">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="40" height="40" alt="React" title="React">
-  <img src="https://skillicons.dev/icons?i=nextjs" width="40" height="40" alt="Next.js" title="Next.js">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="40" height="40" alt="Vite" title="Vite">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="40" height="40" alt="SQLite" title="SQLite">
-  <img src="https://skillicons.dev/icons?i=github" width="40" height="40" alt="GitHub" title="GitHub">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitlab/gitlab-original.svg" width="40" height="40" alt="GitLab" title="GitLab">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mocha/mocha-original.svg" width="40" height="40" alt="Mocha" title="Mocha">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="40" height="40" alt="Figma" title="Figma">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" width="40" height="40" alt="Canva" title="Canva">
-</p>
+## Технологии
 
-**Данные** · Python, SQL, MySQL, SQLite  
-**Веб-разработка** · HTML5, CSS3, JavaScript, TypeScript, PHP, Node.js, React, Next.js, Vite  
-**Программирование и инструменты** · Dart, Flutter, Java, C, C++, C#, Rust, Git, GitHub, GitLab, Linux, Mocha  
-**Дизайн** · Figma, Canva
+| Направление | Языки и инструменты |
+| --- | --- |
+| Данные | **Python**, **SQL**, MySQL, SQLite |
+| Frontend | TypeScript, JavaScript, React, Next.js, Vite, HTML5, CSS3 |
+| Backend | Python, Node.js, PHP |
+| Мобильные и десктопные приложения | Flutter, Dart |
+| Другие языки | Rust, Java, C, C++, C# |
+| Инструменты и дизайн | Git, GitHub, GitLab, Linux, Mocha, Figma, Canva |
 
-## Главный проект · За пределами вышки
+## Проекты с командой [Little Hackathons](https://github.com/Little-hackathons)
+
+<details>
+<summary><strong>Тренажёр к экзамену в Telegram</strong> · Python / Rust</summary>
+
+Учебный бот на основе [проекта nogcoJlHyx](https://github.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation). Ученик отвечает на вопросы из экзаменационного банка, после каждого ответа видит эталон и пояснение, а в конце получает итоговый балл. Вопросы с выбором вариантов и простые числовые ответы проверяются по заданным правилам. Развёрнутые ответы оценивает локальный сервис проверки.
+
+**Что я добавил в форк на Python**
+
+- **Сохранение прогресса в SQLite.** Команда `/resume` возвращает к текущему вопросу даже после перезапуска.
+- **Работа над ошибками.** Команда `/mistakes` открывает тренировку по вопросам, на которые в последний раз ответили неверно. Правильный ответ убирает вопрос из списка повторения.
+- **Повторная проверка при сбое.** Если сервис недоступен, бот сохраняет исходный ответ и балл остаётся прежним. Команда `/retry` проверяет тот же ответ ещё раз.
+
+В **порте на Rust** используются Tokio, reqwest и rusqlite. Он поддерживает тот же банк вопросов (`questions.json`) и ту же базу прогресса (`progress.sqlite3`), что и версия на Python.
+
+<a href="https://raw.githubusercontent.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation/HEAD/assets/demo.png"><img src="https://raw.githubusercontent.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation/HEAD/assets/demo.png" alt="Диалог в Telegram с экзаменационным вопросом, неверным ответом и пояснением бота" width="480"></a>
+
+</details>
+
+Бот с разбором ошибок и сохранением прогресса в SQLite.  
+[Форк на Python](https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation) · [Порт на Rust](https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation-rust)
+
+---
+
+<details>
+<summary><strong>За пределами вышки</strong> · TypeScript / React</summary>
 
 Мы с командой делаем сюжетную 2D-игру для браузера. Её герой, 15-летний Олег, пока не знает, кем хочет стать. По дороге в школу он замечает вышку связи, начинает разбираться в работе мобильных сетей и попадает на стажировку к телеком-инженеру.
 
@@ -205,9 +221,15 @@ The **Rust port** uses Tokio, reqwest, and rusqlite. It can reuse both the quest
 | **Офис связи** | **Финал стажировки** |
 | ![Офис связи](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/src/assets/case-05/office.webp) | ![Финал стажировки](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/screenshots/ending.jpg) |
 
+</details>
+
+Браузерная игра о стажировке у инженера связи.  
 [Играть в браузере](https://little-hackathons.github.io/telecom-intern-release-beta/) · [Репозиторий](https://github.com/Little-hackathons/telecom-intern-release-beta) · [Презентация PDF](https://github.com/Little-hackathons/telecom-intern-release-beta/blob/HEAD/presentation/za-predelami-vyshki.pdf)
 
-## Minder
+---
+
+<details>
+<summary><strong>Minder</strong> · Flutter / Dart</summary>
 
 Личный офлайн-планировщик для Windows и Android на базе [исходного Android-приложения VasinAlexander](https://github.com/VasinAlexander/Minder). Объединяет быструю запись во «Входящие», план дня «Девять дел» (1-3-5), списки с таймингами, матрицу Эйзенхауэра и канбан-доски — без аккаунтов и интернета.
 
@@ -229,23 +251,10 @@ The **Rust port** uses Tokio, reqwest, and rusqlite. It can reuse both the quest
 | :---: | :---: | :---: |
 | <img src="https://raw.githubusercontent.com/Little-hackathons/Minder/main/screenshots/mobile-home.png" width="220" alt="Главная на Android"> | <img src="https://raw.githubusercontent.com/Little-hackathons/Minder/main/screenshots/mobile-matrix.png" width="220" alt="Матрица на Android"> | <img src="https://raw.githubusercontent.com/Little-hackathons/Minder/main/screenshots/mobile-kanban.png" width="220" alt="Канбан на Android"> |
 
+</details>
+
+Офлайн-планировщик для Windows и Android.  
 [Скачать v1.2.0](https://github.com/Little-hackathons/Minder/releases/tag/v1.2.0) · [Репозиторий](https://github.com/Little-hackathons/Minder) · [Оригинал от VasinAlexander](https://github.com/VasinAlexander/Minder)
-
-## Тренажёр к экзамену в Telegram
-
-Учебный бот на основе [проекта nogcoJlHyx](https://github.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation). Ученик отвечает на вопросы из экзаменационного банка, после каждого ответа видит эталон и пояснение, а в конце получает итоговый балл. Вопросы с выбором вариантов и простые числовые ответы проверяются по заданным правилам. Развёрнутые ответы оценивает локальный сервис проверки.
-
-**Что я добавил в форк на Python**
-
-- **Сохранение прогресса в SQLite.** Команда `/resume` возвращает к текущему вопросу даже после перезапуска.
-- **Работа над ошибками.** Команда `/mistakes` открывает тренировку по вопросам, на которые в последний раз ответили неверно. Правильный ответ убирает вопрос из списка повторения.
-- **Повторная проверка при сбое.** Если сервис недоступен, бот сохраняет исходный ответ и балл остаётся прежним. Команда `/retry` проверяет тот же ответ ещё раз.
-
-В **порте на Rust** используются Tokio, reqwest и rusqlite. Он поддерживает тот же банк вопросов (`questions.json`) и ту же базу прогресса (`progress.sqlite3`), что и версия на Python.
-
-<a href="https://raw.githubusercontent.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation/HEAD/assets/demo.png"><img src="https://raw.githubusercontent.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation/HEAD/assets/demo.png" alt="Диалог в Telegram с экзаменационным вопросом, неверным ответом и пояснением бота" width="480"></a>
-
-[Форк на Python](https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation) · [Порт на Rust](https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation-rust)
 
 [Публичные репозитории](https://github.com/DatskiDa?tab=repositories) · [Little Hackathons](https://github.com/Little-hackathons)
 
