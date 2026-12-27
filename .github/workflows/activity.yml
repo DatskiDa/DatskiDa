@@ -1,0 +1,32 @@
+name: Profile activity
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/activity.yml]
+permissions:
+  contents: write
+jobs:
+  activity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: DatskiDa
+          outputs: |
+            activity.svg?color_snake=#8b5cf6&color_dots=#8995a322,#9dd9ff,#56b4ee,#267ed3,#6654d9
+      - name: Publish updated calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          target="repos/$GITHUB_REPOSITORY/contents/assets/activity.svg"
+          sha=$(gh api "$target" --jq .sha 2>/dev/null || true)
+          args=()
+          if [[ "$sha" =~ ^[0-9a-f]{40}$ ]]; then
+            [[ "$(git hash-object activity.svg)" == "$sha" ]] && exit 0
+            args+=(-f "sha=$sha")
+          fi
+          base64 -w0 activity.svg | gh api -X PUT "$target" "${args[@]}" -f message="Refresh contribution calendar" -F content=@- --silent
