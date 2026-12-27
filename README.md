@@ -12,7 +12,7 @@ I build data pipelines and Telegram bots in **Python**, my primary language. I u
   <a href="mailto:matveymelnikov0909@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
   <a href="https://www.figma.com/@Datski"><img src="https://img.shields.io/badge/Figma-24292F?style=for-the-badge&logo=figma&logoColor=white" alt="Figma Community"></a>
   <br>
-  <a href="mailto:melnikovme25@st.ithub.ru"><img src="https://img.shields.io/badge/IThub_Mail-164C9A?style=for-the-badge&logo=maildotru&logoColor=white" alt="IThub Mail"></a>
+  <a href="mailto:datskida.dev@gmail.com"><img src="https://img.shields.io/badge/Work_Email-164C9A?style=for-the-badge&logo=gmail&logoColor=white" alt="Work email — datskida.dev@gmail.com"></a>
   <a href="https://www.instagram.com/datski_da/"><img src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://x.com/G12967290Games"><img src="https://img.shields.io/badge/X-24292F?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)"></a>
   <img src="https://img.shields.io/badge/Discord-datski__da-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: datski_da">
@@ -153,7 +153,7 @@ Department of Programming and IT Product Management
   <a href="mailto:matveymelnikov0909@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
   <a href="https://www.figma.com/@Datski"><img src="https://img.shields.io/badge/Figma-24292F?style=for-the-badge&logo=figma&logoColor=white" alt="Figma Community"></a>
   <br>
-  <a href="mailto:melnikovme25@st.ithub.ru"><img src="https://img.shields.io/badge/IThub_Mail-164C9A?style=for-the-badge&logo=maildotru&logoColor=white" alt="IThub Mail"></a>
+  <a href="mailto:datskida.dev@gmail.com"><img src="https://img.shields.io/badge/%D0%A0%D0%B0%D0%B1%D0%BE%D1%87%D0%B0%D1%8F%20%D0%BF%D0%BE%D1%87%D1%82%D0%B0-164C9A?style=for-the-badge&logo=gmail&logoColor=white" alt="Рабочая почта — datskida.dev@gmail.com"></a>
   <a href="https://www.instagram.com/datski_da/"><img src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://x.com/G12967290Games"><img src="https://img.shields.io/badge/X-24292F?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)"></a>
   <img src="https://img.shields.io/badge/Discord-datski__da-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: datski_da">
