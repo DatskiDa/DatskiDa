@@ -16,7 +16,7 @@
 
 I'm 17 and in my second year studying Data Engineering in the Department of Programming and IT Product Management at IThub College in Moscow. My interests span web interfaces, backend services, and the data pipelines behind them.
 
-I’m currently working with Python and SQL and learning to build data pipelines. With my team at [Little Hackathons](https://github.com/Little-hackathons), I develop [Beyond the Tower](https://github.com/Little-hackathons/telecom-intern-release-beta) and maintain the Windows & Android 1.2.0 release of [Minder](https://github.com/Little-hackathons/Minder).
+My primary programming language is **Python**, and I have advanced **SQL** skills. I’m learning to build data pipelines. With my team at [Little Hackathons](https://github.com/Little-hackathons), I develop [Beyond the Tower](https://github.com/Little-hackathons/telecom-intern-release-beta) and maintain the Windows & Android 1.2.0 release of [Minder](https://github.com/Little-hackathons/Minder).
 
 <p align="center"><img src="assets/ithub-dark-slim.gif" width="100%" alt="Animated IThub logo"></p>
 
@@ -51,7 +51,7 @@ I’m currently working with Python and SQL and learning to build data pipelines
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" width="40" height="40" alt="Canva" title="Canva">
 </p>
 
-**Data** · Python, MySQL, SQLite  
+**Data** · Python, SQL, MySQL, SQLite  
 **Web development** · HTML5, CSS3, JavaScript, TypeScript, PHP, Node.js, React, Next.js, Vite  
 **Programming & tools** · Dart, Flutter, Java, C, C++, C#, Rust, Git, GitHub, GitLab, Linux, Mocha  
 **Design** · Figma, Canva
@@ -143,7 +143,7 @@ The **Rust port** uses Tokio, reqwest, and rusqlite. It can reuse both the quest
 
 Мне 17 лет, я на втором курсе по направлению «Инженерия данных» (Data Engineering) на кафедре «Программирование и управление ИТ-продуктом» в колледже IThub в Москве. Мне интересны веб-интерфейсы, серверная разработка и конвейеры обработки данных.
 
-Сейчас работаю с Python и SQL и учусь строить пайплайны обработки данных. В команде [Little Hackathons](https://github.com/Little-hackathons) разрабатываю браузерную 2D-игру [«За пределами вышки»](https://github.com/Little-hackathons/telecom-intern-release-beta) и развиваю кроссплатформенный планировщик [Minder](https://github.com/Little-hackathons/Minder).
+Мой основной язык программирования — **Python**. Владею **SQL** на продвинутом уровне. Сейчас учусь строить пайплайны обработки данных. В команде [Little Hackathons](https://github.com/Little-hackathons) разрабатываю браузерную 2D-игру [«За пределами вышки»](https://github.com/Little-hackathons/telecom-intern-release-beta) и развиваю кроссплатформенный планировщик [Minder](https://github.com/Little-hackathons/Minder).
 
 <p align="center"><img src="assets/ithub-dark-slim.gif" width="100%" alt="Анимированный логотип IThub"></p>
 
@@ -178,7 +178,7 @@ The **Rust port** uses Tokio, reqwest, and rusqlite. It can reuse both the quest
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" width="40" height="40" alt="Canva" title="Canva">
 </p>
 
-**Данные** · Python, MySQL, SQLite  
+**Данные** · Python, SQL, MySQL, SQLite  
 **Веб-разработка** · HTML5, CSS3, JavaScript, TypeScript, PHP, Node.js, React, Next.js, Vite  
 **Программирование и инструменты** · Dart, Flutter, Java, C, C++, C#, Rust, Git, GitHub, GitLab, Linux, Mocha  
 **Дизайн** · Figma, Canva
