@@ -1,3 +1,5 @@
+<div align="center">
+
 # Matthew
 
 **Open to Data Engineer and Middle Python Developer roles** · [Русская версия](#русская-версия)
@@ -19,12 +21,30 @@ I build data pipelines and Telegram bots in **Python**, my primary language. I u
 
 ## Technical skills
 
-| Area | Tools and experience |
-| --- | --- |
-| Data processing | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="30" height="30" alt="Python" title="Python"> &nbsp; <img src="https://cdn.simpleicons.org/pandas/8289df" width="30" height="30" alt="pandas" title="pandas"> &nbsp; <img src="https://cdn.simpleicons.org/apachearrow/ee8536" width="30" height="30" alt="PyArrow" title="PyArrow"><br>CSV validation, Parquet export |
-| Databases | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" width="30" height="30" alt="SQL" title="SQL"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="30" height="30" alt="PostgreSQL" title="PostgreSQL"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="30" height="30" alt="SQLite" title="SQLite"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="30" height="30" alt="MySQL" title="MySQL"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/duckdb/duckdb-original.svg" width="30" height="30" alt="DuckDB" title="DuckDB"><br>upserts and reporting queries |
-| Pipelines | <img src="assets/dbt.svg" width="30" height="30" alt="dbt" title="dbt"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apacheairflow/apacheairflow-original.svg" width="30" height="30" alt="Apache Airflow" title="Apache Airflow"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="30" height="30" alt="Docker Compose" title="Docker Compose"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="30" height="30" alt="GitHub Actions" title="GitHub Actions"><br>scheduling and data tests |
-| Application development | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="30" height="30" alt="TypeScript" title="TypeScript"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="30" height="30" alt="React" title="React"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="30" height="30" alt="Flutter" title="Flutter"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="30" height="30" alt="Dart" title="Dart"> &nbsp; <img src="https://cdn.simpleicons.org/rust/9099a5" width="30" height="30" alt="Rust" title="Rust"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="30" height="30" alt="Git" title="Git"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="30" height="30" alt="Linux" title="Linux"> |
+<table align="center">
+  <tr>
+    <th align="center">Area</th>
+    <th align="center">Tools and experience</th>
+  </tr>
+  <tr>
+    <td align="center">Data processing</td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="30" height="30" alt="Python" title="Python"> &nbsp; <img src="https://cdn.simpleicons.org/pandas/8289df" width="30" height="30" alt="pandas" title="pandas"> &nbsp; <img src="https://cdn.simpleicons.org/apachearrow/ee8536" width="30" height="30" alt="PyArrow" title="PyArrow"><br>CSV validation, Parquet export</td>
+  </tr>
+  <tr>
+    <td align="center">Databases</td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" width="30" height="30" alt="SQL" title="SQL"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="30" height="30" alt="PostgreSQL" title="PostgreSQL"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="30" height="30" alt="SQLite" title="SQLite"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="30" height="30" alt="MySQL" title="MySQL"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/duckdb/duckdb-original.svg" width="30" height="30" alt="DuckDB" title="DuckDB"><br>upserts and reporting queries</td>
+  </tr>
+  <tr>
+    <td align="center">Pipelines</td>
+    <td align="center"><img src="assets/dbt.svg" width="30" height="30" alt="dbt" title="dbt"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apacheairflow/apacheairflow-original.svg" width="30" height="30" alt="Apache Airflow" title="Apache Airflow"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="30" height="30" alt="Docker Compose" title="Docker Compose"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="30" height="30" alt="GitHub Actions" title="GitHub Actions"><br>scheduling and data tests</td>
+  </tr>
+  <tr>
+    <td align="center">Application development</td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="30" height="30" alt="TypeScript" title="TypeScript"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="30" height="30" alt="React" title="React"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="30" height="30" alt="Flutter" title="Flutter"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="30" height="30" alt="Dart" title="Dart"> &nbsp; <img src="https://cdn.simpleicons.org/rust/9099a5" width="30" height="30" alt="Rust" title="Rust"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="30" height="30" alt="Git" title="Git"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="30" height="30" alt="Linux" title="Linux"></td>
+  </tr>
+</table>
+
+</div>
 
 ## [Atlas](https://github.com/DatskiDa/atlas)
 
@@ -138,6 +158,8 @@ Department of Programming and IT Product Management
 <details>
 <summary>Профиль на русском</summary>
 
+<div align="center">
+
 # Матвей
 
 **Ищу работу на позиции Data Engineer или Middle Python Developer**
@@ -159,12 +181,30 @@ Department of Programming and IT Product Management
 
 ## Технические навыки
 
-| Направление | Инструменты и опыт |
-| --- | --- |
-| Обработка данных | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="30" height="30" alt="Python" title="Python"> &nbsp; <img src="https://cdn.simpleicons.org/pandas/8289df" width="30" height="30" alt="pandas" title="pandas"> &nbsp; <img src="https://cdn.simpleicons.org/apachearrow/ee8536" width="30" height="30" alt="PyArrow" title="PyArrow"><br>проверка CSV и выгрузка в Parquet |
-| Базы данных | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" width="30" height="30" alt="SQL" title="SQL"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="30" height="30" alt="PostgreSQL" title="PostgreSQL"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="30" height="30" alt="SQLite" title="SQLite"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="30" height="30" alt="MySQL" title="MySQL"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/duckdb/duckdb-original.svg" width="30" height="30" alt="DuckDB" title="DuckDB"><br>обновление записей и аналитические запросы |
-| Пайплайны | <img src="assets/dbt.svg" width="30" height="30" alt="dbt" title="dbt"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apacheairflow/apacheairflow-original.svg" width="30" height="30" alt="Apache Airflow" title="Apache Airflow"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="30" height="30" alt="Docker Compose" title="Docker Compose"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="30" height="30" alt="GitHub Actions" title="GitHub Actions"><br>запуск по расписанию и тесты данных |
-| Разработка приложений | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="30" height="30" alt="TypeScript" title="TypeScript"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="30" height="30" alt="React" title="React"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="30" height="30" alt="Flutter" title="Flutter"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="30" height="30" alt="Dart" title="Dart"> &nbsp; <img src="https://cdn.simpleicons.org/rust/9099a5" width="30" height="30" alt="Rust" title="Rust"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="30" height="30" alt="Git" title="Git"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="30" height="30" alt="Linux" title="Linux"> |
+<table align="center">
+  <tr>
+    <th align="center">Направление</th>
+    <th align="center">Инструменты и опыт</th>
+  </tr>
+  <tr>
+    <td align="center">Обработка данных</td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="30" height="30" alt="Python" title="Python"> &nbsp; <img src="https://cdn.simpleicons.org/pandas/8289df" width="30" height="30" alt="pandas" title="pandas"> &nbsp; <img src="https://cdn.simpleicons.org/apachearrow/ee8536" width="30" height="30" alt="PyArrow" title="PyArrow"><br>проверка CSV и выгрузка в Parquet</td>
+  </tr>
+  <tr>
+    <td align="center">Базы данных</td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" width="30" height="30" alt="SQL" title="SQL"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="30" height="30" alt="PostgreSQL" title="PostgreSQL"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="30" height="30" alt="SQLite" title="SQLite"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="30" height="30" alt="MySQL" title="MySQL"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/duckdb/duckdb-original.svg" width="30" height="30" alt="DuckDB" title="DuckDB"><br>обновление записей и аналитические запросы</td>
+  </tr>
+  <tr>
+    <td align="center">Пайплайны</td>
+    <td align="center"><img src="assets/dbt.svg" width="30" height="30" alt="dbt" title="dbt"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apacheairflow/apacheairflow-original.svg" width="30" height="30" alt="Apache Airflow" title="Apache Airflow"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="30" height="30" alt="Docker Compose" title="Docker Compose"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="30" height="30" alt="GitHub Actions" title="GitHub Actions"><br>запуск по расписанию и тесты данных</td>
+  </tr>
+  <tr>
+    <td align="center">Разработка приложений</td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="30" height="30" alt="TypeScript" title="TypeScript"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="30" height="30" alt="React" title="React"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="30" height="30" alt="Flutter" title="Flutter"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="30" height="30" alt="Dart" title="Dart"> &nbsp; <img src="https://cdn.simpleicons.org/rust/9099a5" width="30" height="30" alt="Rust" title="Rust"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="30" height="30" alt="Git" title="Git"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="30" height="30" alt="Linux" title="Linux"></td>
+  </tr>
+</table>
+
+</div>
 
 ## [Atlas](https://github.com/DatskiDa/atlas)
 
