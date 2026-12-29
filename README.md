@@ -26,14 +26,14 @@ I build data pipelines and Telegram bots in **Python**, my primary language. I u
 | Pipelines | <img src="assets/dbt.svg" width="30" height="30" alt="dbt" title="dbt"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apacheairflow/apacheairflow-original.svg" width="30" height="30" alt="Apache Airflow" title="Apache Airflow"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="30" height="30" alt="Docker Compose" title="Docker Compose"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="30" height="30" alt="GitHub Actions" title="GitHub Actions"><br>scheduling and data tests |
 | Application development | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="30" height="30" alt="TypeScript" title="TypeScript"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="30" height="30" alt="React" title="React"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="30" height="30" alt="Flutter" title="Flutter"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="30" height="30" alt="Dart" title="Dart"> &nbsp; <img src="https://cdn.simpleicons.org/rust/9099a5" width="30" height="30" alt="Rust" title="Rust"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="30" height="30" alt="Git" title="Git"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="30" height="30" alt="Linux" title="Linux"> |
 
-## [Retail ETL Pipeline](https://github.com/DatskiDa/retail-etl-pipeline)
+## [Atlas](https://github.com/DatskiDa/atlas)
 
-I built a pipeline that validates online orders, loads them into PostgreSQL and creates daily and product sales tables with dbt.
+I built a daily GitHub project discovery pipeline and local web radar in **Python**, **SQLite**, and **FastAPI** — split into ingestion (`Voyager`), contract validation (`Compass`), and storage/analytics (`Atlas`).
 
-- On a synthetic dataset of 26 orders, the pipeline accepted 18 and isolated 8 with a reason for each rejection.
-- I used PostgreSQL `ON CONFLICT` to prevent duplicate orders on reruns and added 11 dbt tests, including a revenue check across tables.
+- Tracks daily star snapshots by immutable `repo_id` using SQL window functions to compute 24-hour growth, missing days, and repository renames without duplicate rows on reruns.
+- Includes a multi-profile Discovery Engine with noise filtering, isolated OSV dependency and Windows AMSI release checks bound to commit SHA, a FastAPI web UI, and 76 automated tests running in GitHub Actions CI (Linux & Windows).
 
-[SQL queries](https://github.com/DatskiDa/retail-etl-pipeline/blob/HEAD/sql/analysis.sql) · [Analysis notebook](https://github.com/DatskiDa/retail-etl-pipeline/blob/HEAD/notebooks/retail_analysis.ipynb) · [Airflow DAG](https://github.com/DatskiDa/retail-etl-pipeline/blob/HEAD/dags/retail_etl_dag.py)
+[Architecture](https://github.com/DatskiDa/atlas/blob/HEAD/ARCHITECTURE.md) · [SQLite storage & SQL](https://github.com/DatskiDa/atlas/blob/HEAD/src/atlas/storage.py) · [FastAPI Web UI](https://github.com/DatskiDa/atlas/blob/HEAD/src/atlas/web.py) · [CI workflow](https://github.com/DatskiDa/atlas/blob/HEAD/.github/workflows/ci.yml)
 
 ## Projects with [Little Hackathons](https://github.com/Little-hackathons)
 
@@ -166,14 +166,14 @@ Department of Programming and IT Product Management
 | Пайплайны | <img src="assets/dbt.svg" width="30" height="30" alt="dbt" title="dbt"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apacheairflow/apacheairflow-original.svg" width="30" height="30" alt="Apache Airflow" title="Apache Airflow"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="30" height="30" alt="Docker Compose" title="Docker Compose"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="30" height="30" alt="GitHub Actions" title="GitHub Actions"><br>запуск по расписанию и тесты данных |
 | Разработка приложений | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="30" height="30" alt="TypeScript" title="TypeScript"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="30" height="30" alt="React" title="React"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="30" height="30" alt="Flutter" title="Flutter"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="30" height="30" alt="Dart" title="Dart"> &nbsp; <img src="https://cdn.simpleicons.org/rust/9099a5" width="30" height="30" alt="Rust" title="Rust"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="30" height="30" alt="Git" title="Git"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="30" height="30" alt="Linux" title="Linux"> |
 
-## [Retail ETL Pipeline](https://github.com/DatskiDa/retail-etl-pipeline/blob/HEAD/README.ru.md)
+## [Atlas](https://github.com/DatskiDa/atlas)
 
-Разработал пайплайн для интернет-магазина. Он проверяет заказы, загружает их в PostgreSQL и с помощью dbt строит витрины продаж по дням и товарам.
+Разработал ежедневный пайплайн обнаружения полезных open-source проектов GitHub и локальный веб-интерфейс на **Python**, **SQLite** и **FastAPI** с разделением на загрузку (`Voyager`), валидацию контракта (`Compass`) и аналитику (`Atlas`).
 
-- На тестовом наборе из 26 заказов пайплайн принял 18, а 8 записей с ошибками сохранил отдельно с указанием причин.
-- Настроил загрузку через `ON CONFLICT`, чтобы повторный запуск не создавал дубликаты. Добавил 11 тестов dbt, включая сверку выручки между таблицами.
+- Сохраняет ежедневные снимки по постоянному `repo_id` и через оконные функции SQL считает суточный прирост звёзд, пропуски наблюдений и переименования без дублей при повторных запусках.
+- Включает Discovery Engine с фильтром шума, изолированную проверку зависимостей через OSV и файлов релиза через Windows AMSI с привязкой к SHA коммита, веб-интерфейс на FastAPI и 76 автотестов в GitHub Actions CI (Linux и Windows).
 
-[SQL-запросы](https://github.com/DatskiDa/retail-etl-pipeline/blob/HEAD/sql/analysis.sql) · [Анализ данных](https://github.com/DatskiDa/retail-etl-pipeline/blob/HEAD/notebooks/retail_analysis.ru.ipynb) · [Граф Airflow](https://github.com/DatskiDa/retail-etl-pipeline/blob/HEAD/dags/retail_etl_dag.py)
+[Архитектура](https://github.com/DatskiDa/atlas/blob/HEAD/ARCHITECTURE.md) · [Хранилище и SQL](https://github.com/DatskiDa/atlas/blob/HEAD/src/atlas/storage.py) · [Веб-интерфейс FastAPI](https://github.com/DatskiDa/atlas/blob/HEAD/src/atlas/web.py) · [CI-пайплайн](https://github.com/DatskiDa/atlas/blob/HEAD/.github/workflows/ci.yml)
 
 ## Проекты с командой [Little Hackathons](https://github.com/Little-hackathons)
 
