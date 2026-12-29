@@ -8,8 +8,6 @@ Moscow · Remote, hybrid or on-site · English B1
 
 I build data pipelines and Telegram bots in **Python**, my primary language. I use **SQL** at an advanced level to build reporting tables and check that sales totals match across processing stages.
 
-[![Скачать резюме (PDF, RU)](https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D1%80%D0%B5%D0%B7%D1%8E%D0%BC%D0%B5-PDF%20RU-006C69?style=for-the-badge)](https://github.com/DatskiDa/DatskiDa/raw/refs/heads/main/assets/Matthew-CV-RU.pdf) [![Download CV (PDF, EN)](https://img.shields.io/badge/Download%20CV-PDF%20EN-132A43?style=for-the-badge)](https://github.com/DatskiDa/DatskiDa/raw/refs/heads/main/assets/Matthew-CV-EN.pdf)
-
 <p align="center"><a href="https://t.me/datskida"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="https://www.figma.com/@Datski"><img src="https://img.shields.io/badge/Figma-24292F?style=for-the-badge&logo=figma&logoColor=white" alt="Figma Community"></a>
   <br>
@@ -167,8 +165,6 @@ Department of Programming and IT Product Management
 Москва · Удалённо, гибрид или офис · Английский B1
 
 Мой основной язык — **Python**. На нём я пишу пайплайны обработки данных и Telegram-ботов. Владею **SQL** на продвинутом уровне. Строю витрины данных и сверяю выручку на разных этапах загрузки.
-
-[![Скачать резюме (PDF, RU)](https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D1%80%D0%B5%D0%B7%D1%8E%D0%BC%D0%B5-PDF%20RU-006C69?style=for-the-badge)](https://github.com/DatskiDa/DatskiDa/raw/refs/heads/main/assets/Matthew-CV-RU.pdf) [![Download CV (PDF, EN)](https://img.shields.io/badge/Download%20CV-PDF%20EN-132A43?style=for-the-badge)](https://github.com/DatskiDa/DatskiDa/raw/refs/heads/main/assets/Matthew-CV-EN.pdf)
 
 <p align="center"><a href="https://t.me/datskida"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="https://www.figma.com/@Datski"><img src="https://img.shields.io/badge/Figma-24292F?style=for-the-badge&logo=figma&logoColor=white" alt="Figma Community"></a>
